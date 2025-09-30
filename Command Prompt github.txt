@@ -1,0 +1,214 @@
+Microsoft Windows [Version 10.0.26100.6584]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\OWNER>git
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone      Clone a repository into a new directory
+   init       Create an empty Git repository or reinitialize anexisting one
+
+work on the current change (see also: git help everyday)
+   add        Add file contents to the index
+   mv         Move or rename a file, a directory, or a symlink
+   restore    Restore working tree files
+   rm         Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect     Use binary search to find the commit that introduced a bug
+   diff       Show changes between commits, commit and working tree, etc
+   grep       Print lines matching a pattern
+   log        Show commit logs
+   show       Show various types of objects
+   status     Show the working tree status
+
+grow, mark and tweak your common history
+   backfill   Download missing objects in a partial clone
+   branch     List, create, or delete branches
+   commit     Record changes to the repository
+   merge      Join two or more development histories together
+   rebase     Reapply commits on top of another base tip
+   reset      Reset current HEAD to the specified state
+   switch     Switch branches
+   tag        Create, list, delete or verify a tag object signed with GPG
+
+collaborate (see also: git help workflows)
+   fetch      Download objects and refs from another repository
+   pull       Fetch from and integrate with another repository or a local branch
+   push       Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system.
+
+C:\Users\OWNER>git config --global user.name Anwar Mohamed
+
+C:\Users\OWNER>git config --global user.email amohamed253@myseneca.ca
+
+C:\Users\OWNER>git config --list
+diff.astextplain.textconv=astextplain
+filter.lfs.clean=git-lfs clean -- %f
+filter.lfs.smudge=git-lfs smudge -- %f
+filter.lfs.process=git-lfs filter-process
+filter.lfs.required=true
+http.sslbackend=schannel
+core.autocrlf=true
+core.fscache=true
+core.symlinks=false
+core.editor=notepad
+pull.rebase=false
+credential.helper=manager
+credential.https://dev.azure.com.usehttppath=true
+init.defaultbranch=main
+gui.recentrepo=C:/Users/OWNER/Documents
+user.name=amohamed253@myseneca.ca
+user.name=Anwar
+user.email=amohamed253@myseneca.ca
+user.name=Anwar
+
+C:\Users\OWNER>mkdir cep146-nbb-lab5
+A subdirectory or file cep146-nbb-lab5 already exists.
+
+C:\Users\OWNER>cd cep146-nbb-lab5
+
+C:\Users\OWNER\cep146-nbb-lab5>git init
+Reinitialized existing Git repository in C:/Users/OWNER/cep146-nbb-lab5/.git/
+
+C:\Users\OWNER\cep146-nbb-lab5>dir /a
+ Volume in drive C is Windows
+ Volume Serial Number is 4A49-86E9
+
+ Directory of C:\Users\OWNER\cep146-nbb-lab5
+
+09/30/2025  02:55 PM    <DIR>          .
+09/30/2025  05:08 PM    <DIR>          ..
+09/30/2025  05:09 PM    <DIR>          .git
+09/30/2025  02:55 PM             3,284 info
+               1 File(s)          3,284 bytes
+               3 Dir(s)  55,508,930,560 bytes free
+
+C:\Users\OWNER\cep146-nbb-lab5>systeminfo > info
+
+C:\Users\OWNER\cep146-nbb-lab5>whoami >> info
+
+C:\Users\OWNER\cep146-nbb-lab5>git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   info
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+C:\Users\OWNER\cep146-nbb-lab5>git add .
+
+C:\Users\OWNER\cep146-nbb-lab5>git commit -m "Initial commit: info file"
+[main a9bbcfc] Initial commit: info file
+ 1 file changed, 9 insertions(+), 6 deletions(-)
+
+C:\Users\OWNER\cep146-nbb-lab5>git log --oneline
+a9bbcfc (HEAD -> main) Initial commit: info file
+095a894 Initial commit: info file
+
+C:\Users\OWNER\cep146-nbb-lab5>mkdir "cookie.md"
+
+C:\Users\OWNER\cep146-nbb-lab5>git branch
+* main
+
+C:\Users\OWNER\cep146-nbb-lab5>git checkout -b cookie-tests
+Switched to a new branch 'cookie-tests'
+
+C:\Users\OWNER\cep146-nbb-lab5>git branch
+* cookie-tests
+  main
+
+C:\Users\OWNER\cep146-nbb-lab5>git add cookie.md
+
+C:\Users\OWNER\cep146-nbb-lab5>git commit -m "I looked up the recipe"
+On branch cookie-tests
+nothing to commit, working tree clean
+
+C:\Users\OWNER\cep146-nbb-lab5>git log --oneline
+a9bbcfc (HEAD -> cookie-tests, main) Initial commit: info file
+095a894 Initial commit: info file
+
+C:\Users\OWNER\cep146-nbb-lab5>git checkout main
+Switched to branch 'main'
+
+C:\Users\OWNER\cep146-nbb-lab5>git checkout -b appetizers
+Switched to a new branch 'appetizers'
+
+C:\Users\OWNER\cep146-nbb-lab5>mkdir "appetizer.md"
+
+C:\Users\OWNER\cep146-nbb-lab5>git add appetizer.md
+
+C:\Users\OWNER\cep146-nbb-lab5>git commit -m "I made some appetizer"
+On branch appetizers
+nothing to commit, working tree clean
+
+C:\Users\OWNER\cep146-nbb-lab5>git checkout main
+Switched to branch 'main'
+
+C:\Users\OWNER\cep146-nbb-lab5>git merge cookie-tests
+Already up to date.
+
+C:\Users\OWNER\cep146-nbb-lab5>git merge appetizers
+Already up to date.
+
+C:\Users\OWNER\cep146-nbb-lab5>dir
+ Volume in drive C is Windows
+ Volume Serial Number is 4A49-86E9
+
+ Directory of C:\Users\OWNER\cep146-nbb-lab5
+
+09/30/2025  05:16 PM    <DIR>          .
+09/30/2025  05:15 PM    <DIR>          ..
+09/30/2025  05:16 PM    <DIR>          appetizer.md
+09/30/2025  05:12 PM    <DIR>          cookie.md
+09/30/2025  05:10 PM             3,514 info
+               1 File(s)          3,514 bytes
+               4 Dir(s)  55,514,411,008 bytes free
+
+C:\Users\OWNER\cep146-nbb-lab5>git log --oneline --graph
+* a9bbcfc (HEAD -> main, cookie-tests, appetizers) Initial commit: info file
+* 095a894 Initial commit: info file
+
+C:\Users\OWNER\cep146-nbb-lab5>git branch -d cookie-tests
+Deleted branch cookie-tests (was a9bbcfc).
+
+C:\Users\OWNER\cep146-nbb-lab5>git branch -d appetizers
+Deleted branch appetizers (was a9bbcfc).
+
+C:\Users\OWNER\cep146-nbb-lab5>git remote add origin https://github.com/starhidig24@gmail.com/cep-nbb-lab5
+
+C:\Users\OWNER\cep146-nbb-lab5>git remote -v
+origin  https://github.com/starhidig24@gmail.com/cep-nbb-lab5 (fetch)
+origin  https://github.com/starhidig24@gmail.com/cep-nbb-lab5 (push)
+
+C:\Users\OWNER\cep146-nbb-lab5>git remote add origin https://github.com/starhidig24-blip/cep-nbb-lab5.git
+error: remote origin already exists.
+
+C:\Users\OWNER\cep146-nbb-lab5>git remote add origin https://github.com/starhidig24-blip/cep-nbb-lab5.git
+error: remote origin already exists.
+
+C:\Users\OWNER\cep146-nbb-lab5>origin main
+'origin' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\OWNER\cep146-nbb-lab5>git pull origin main
+remote: Repository not found.
+fatal: repository 'https://github.com/starhidig24@gmail.com/cep-nbb-lab5/' not found
+
+C:\Users\OWNER\cep146-nbb-lab5>git push -u origin main
+remote: Repository not found.
+fatal: repository 'https://github.com/starhidig24@gmail.com/cep-nbb-lab5/' not found
+
+C:\Users\OWNER\cep146-nbb-lab5>
